@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/firefox-webext-browser": "^120.0.4",
+    "@types/firefox-webext-browser": "^143.0.1",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^4.1.12",
     "esbuild": "^0.28.2",
