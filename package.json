@@ -35,9 +35,9 @@
     "@vitest/coverage-v8": "^4.1.12",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "typescript": "^5.5.4",
-    "typescript-eslint": "^8.73.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^4.1.10"
   },
   "overrides": {
