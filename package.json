@@ -10,7 +10,7 @@
     "url": "https://github.com/mheci/Orbis.git"
   },
   "engines": {
-    "node": ">=20.20.2"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "clean": "node scripts/clean.mjs",
@@ -31,7 +31,7 @@
   "devDependencies": {
     "@eslint/js": "^9.9.0",
     "@types/firefox-webext-browser": "^120.0.4",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^4.1.12",
     "esbuild": "^0.28.2",
     "eslint": "^9.9.0",
