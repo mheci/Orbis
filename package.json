@@ -29,12 +29,12 @@
     "ci": "npm run lint && npm run typecheck && npm run test && npm run package"
   },
   "devDependencies": {
-    "@eslint/js": "^9.9.0",
+    "@eslint/js": "^10.0.1",
     "@types/firefox-webext-browser": "^120.0.4",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^4.1.12",
     "esbuild": "^0.28.2",
-    "eslint": "^9.9.0",
+    "eslint": "^10.17.0",
     "prettier": "^3.10.1",
     "typescript": "^5.5.4",
     "typescript-eslint": "^8.73.0",
